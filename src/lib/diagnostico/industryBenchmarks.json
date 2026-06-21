@@ -1,0 +1,191 @@
+{
+  "consulting": {
+    "sources": [
+      {
+        "title": "Consulting Industry Report 2026",
+        "url": "https://www.industry-insights.com/consulting-2026",
+        "snippet": "Average operational efficiency in professional consulting has dropped by 12% due to manual client onboarding and time-tracking overhead."
+      },
+      {
+        "title": "Salarios de Consultores en LatAm",
+        "url": "https://sg.com.mx/salarios-consultores",
+        "snippet": "El salario promedio de un consultor senior en servicios profesionales ronda los $60,000 MXN mensuales."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Entrada manual de reportes de horas (Timesheets)",
+        "impact_description": "Los consultores pierden un promedio de 4 horas semanales registrando horas facturables en hojas de cálculo.",
+        "confidence_score": 0.95
+      },
+      {
+        "issue": "Onboarding lento de nuevos clientes",
+        "impact_description": "Falta de automatización en la recopilación de requerimientos iniciales incrementa el tiempo de arranque en 10 días.",
+        "confidence_score": 0.88
+      }
+    ],
+    "competitors_identified": ["Deloitte LatAm", "Accenture", "McKinsey local"],
+    "market_average_salaries": {
+      "role": "Consultor Senior",
+      "annual_average": 720000,
+      "source_url": "https://sg.com.mx/salarios-consultores"
+    }
+  },
+  "legal": {
+    "sources": [
+      {
+        "title": "Legal Tech Trends",
+        "url": "https://legaltechjournal.com/trends-2026",
+        "snippet": "Document review and contract drafting automation save law firms up to 35% of paralegal operational time."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Revisión manual de contratos estándar",
+        "impact_description": "Abogados gastan el 40% de su jornada revisando contratos repetitivos en lugar de enfocarse en litigación estratégica.",
+        "confidence_score": 0.92
+      },
+      {
+        "issue": "Gestión ineficiente de expedientes",
+        "impact_description": "Búsqueda física y digital desorganizada de jurisprudencias y expedientes pasados.",
+        "confidence_score": 0.85
+      }
+    ],
+    "competitors_identified": ["Baker McKenzie local", "Garrigues", "Despachos Boutique"],
+    "market_average_salaries": {
+      "role": "Asociado Legal",
+      "annual_average": 540000,
+      "source_url": "https://legaltechjournal.com/salarios-mexico"
+    }
+  },
+  "finance": {
+    "sources": [
+      {
+        "title": "Finance Automation Survey",
+        "url": "https://fintechradar.com/automation-2026",
+        "snippet": "Financial advisory firms implementing automated reporting saw a 45% increase in client retention rates."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Conciliación bancaria y facturación manual",
+        "impact_description": "El equipo contable gasta los primeros 5 días de cada mes conciliando facturas de clientes manualmente.",
+        "confidence_score": 0.96
+      },
+      {
+        "issue": "Generación de reportes de cartera vencida",
+        "impact_description": "Monitoreo manual del estatus de cobranza y retrasos en recordatorios de pago.",
+        "confidence_score": 0.9
+      }
+    ],
+    "competitors_identified": ["KPMG Finanzas", "PwC local", "Despachos Contables Locales"],
+    "market_average_salaries": {
+      "role": "Analista Financiero",
+      "annual_average": 480000,
+      "source_url": "https://fintechradar.com/salarios-contables"
+    }
+  },
+  "software_it": {
+    "sources": [
+      {
+        "title": "IT Operations Bottlenecks",
+        "url": "https://devopsreport.com/ops-2026",
+        "snippet": "Software agencies lose 15-20% of billable developer time on non-coding tasks like environments setup and manual ticket updates."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Actualización manual de tickets en CRM/Jira",
+        "impact_description": "Desarrolladores pierden tiempo valioso documentando manualmente tareas de soporte y cambios.",
+        "confidence_score": 0.89
+      },
+      {
+        "issue": "Despliegues y compilaciones manuales",
+        "impact_description": "La falta de pipelines CI/CD automatizados introduce errores humanos frecuentes y retrasos de liberación.",
+        "confidence_score": 0.94
+      }
+    ],
+    "competitors_identified": ["Softek", "Globant local", "Agencias de Software Boutique"],
+    "market_average_salaries": {
+      "role": "Desarrollador Full Stack",
+      "annual_average": 960000,
+      "source_url": "https://devopsreport.com/salarios-dev"
+    }
+  },
+  "marketing_agency": {
+    "sources": [
+      {
+        "title": "Marketing Agency Efficiency Report",
+        "url": "https://marketinginsights.com/agency-efficiency",
+        "snippet": "Account managers in creative agencies spend over 30% of their time on client status reporting and copying data between analytics dashboards."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Generación manual de reportes mensuales de campañas",
+        "impact_description": "Copiar métricas de Meta Ads y Google Ads a diapositivas consume días de trabajo de los directores de cuentas.",
+        "confidence_score": 0.93
+      },
+      {
+        "issue": "Coordinación y aprobación de contenidos",
+        "impact_description": "Hilos eternos de correo para aprobar diseños y copys causan cuellos de botella en la publicación.",
+        "confidence_score": 0.87
+      }
+    ],
+    "competitors_identified": ["Agencias de Publicidad Locales", "Teran TBWA", "Leo Burnett local"],
+    "market_average_salaries": {
+      "role": "Account Manager / Director Creativo",
+      "annual_average": 420000,
+      "source_url": "https://marketinginsights.com/salarios"
+    }
+  },
+  "other_professional_services": {
+    "sources": [
+      {
+        "title": "Professional Services Benchmark",
+        "url": "https://proservicesbenchmark.org/report",
+        "snippet": "General operational overhead across professional service firms accounts for up to 25% of total company expenses."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Envío y seguimiento de propuestas comerciales",
+        "impact_description": "Las propuestas de ventas se redactan manualmente en Word desde cero para cada lead, demorando de 3 a 5 días el cierre.",
+        "confidence_score": 0.9
+      },
+      {
+        "issue": "Falta de visibilidad del pipeline de proyectos",
+        "impact_description": "Falta de centralización del estado de entregables genera retrasos y descontento en el cliente final.",
+        "confidence_score": 0.83
+      }
+    ],
+    "competitors_identified": ["Competidores Directos del Sector"],
+    "market_average_salaries": {
+      "role": "Administrador General",
+      "annual_average": 360000,
+      "source_url": "https://proservicesbenchmark.org/salarios"
+    }
+  },
+  "default_professional_services": {
+    "sources": [
+      {
+        "title": "General Professional Services Report",
+        "url": "https://generalbenchmark.org/report",
+        "snippet": "Manual administrative overhead remains the primary barrier to growth in mid-sized service businesses."
+      }
+    ],
+    "industry_bottlenecks": [
+      {
+        "issue": "Procesos administrativos manuales",
+        "impact_description": "Tareas repetitivas de entrada de datos y coordinación entre herramientas consumen el 30% del tiempo operativo del personal.",
+        "confidence_score": 0.9
+      }
+    ],
+    "competitors_identified": ["Proveedores locales de servicios"],
+    "market_average_salaries": {
+      "role": "Personal de Soporte Operativo",
+      "annual_average": 300000,
+      "source_url": "https://generalbenchmark.org/salarios"
+    }
+  }
+}

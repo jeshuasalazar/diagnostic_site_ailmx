@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #FBFAF6; /* --paper */
+  --foreground: #0E1B2C; /* --ink */
+  
+  --ai-blue: #2D88E8;
+  --ai-blue-deep: #1A5FB4;
+  --ai-blue-soft: #E6F0FB;
+  --ink: #0E1B2C;
+  --ink-2: #1F2D42;
+  --mute: #6B7484;
+  --line: #E8E5DD;
+  --line-soft: #F0EDE5;
+  --cloud: #F4F2EC;
+  --paper: #FBFAF6;
+  --white: #FFFFFF;
+  --coral: #FF6B47;
+  --sage: #6B9080;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-ai-blue: var(--ai-blue);
+  --color-ai-blue-deep: var(--ai-blue-deep);
+  --color-ai-blue-soft: var(--ai-blue-soft);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-cloud: var(--cloud);
+  --color-paper: var(--paper);
+  --color-white: var(--white);
+  --color-coral: var(--coral);
+  --color-sage: var(--sage);
+  
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Custom Micro-animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
