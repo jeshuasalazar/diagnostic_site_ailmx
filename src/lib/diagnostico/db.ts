@@ -12,19 +12,29 @@ let pgPool: Pool | null = null;
 let sqliteDb: sqlite3.Database | null = null;
 
 if (isPostgres) {
-  const databaseHost = new URL(process.env.DATABASE_URL!).hostname;
+  let databaseHost = 'unknown';
+  try {
+    databaseHost = new URL(process.env.DATABASE_URL!).hostname;
+  } catch (urlError) {
+    console.warn('⚠️ [DB] No se pudo parsear el hostname de DATABASE_URL. Usando predeterminado.');
+  }
+
   console.log(`🔌 [DB] Conectando a PostgreSQL (${databaseHost})...`);
-  pgPool = new Pool({
-    connectionString: process.env.DATABASE_URL,
-    connectionTimeoutMillis: 10000,
-    keepAlive: true,
-    ssl: {
-      rejectUnauthorized: false
-    }
-  });
-  pgPool.on('error', (err) => {
-    console.error('❌ [DB] Error en pool PostgreSQL:', err);
-  });
+  try {
+    pgPool = new Pool({
+      connectionString: process.env.DATABASE_URL,
+      connectionTimeoutMillis: 10000,
+      keepAlive: true,
+      ssl: {
+        rejectUnauthorized: false
+      }
+    });
+    pgPool.on('error', (err) => {
+      console.error('❌ [DB] Error en pool PostgreSQL:', err);
+    });
+  } catch (poolError) {
+    console.error('❌ [DB] Error al inicializar Pool de PostgreSQL:', poolError);
+  }
 } else {
   console.log('📁 [DB] Conectando a SQLite local (diagnostico.db)...');
   const dbPath = path.join(process.cwd(), 'diagnostico.db');
