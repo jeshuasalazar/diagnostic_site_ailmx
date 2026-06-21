@@ -107,6 +107,10 @@ export async function initDb() {
 }
 
 // Auto-inicializar en import si estamos corriendo en producción o en backend routes
-initDb().catch(err => {
-  console.error('❌ [DB] Auto-inicialización falló:', err);
-});
+// Pero evitar hacerlo durante el build de Next.js para prevenir fallos por falta de conexión
+if (process.env.NEXT_PHASE !== 'phase-production-build') {
+  initDb().catch(err => {
+    console.error('❌ [DB] Auto-inicialización falló:', err);
+  });
+}
+
