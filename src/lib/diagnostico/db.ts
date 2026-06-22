@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import { Pool } from 'pg';
-import sqlite3 from 'sqlite3';
 
 const isPostgres = process.env.DATABASE_URL && (
   process.env.DATABASE_URL.startsWith('postgres://') || 
@@ -9,7 +8,7 @@ const isPostgres = process.env.DATABASE_URL && (
 );
 
 let pgPool: Pool | null = null;
-let sqliteDb: sqlite3.Database | null = null;
+let sqliteDb: any = null;
 
 if (isPostgres) {
   let databaseHost = 'unknown';
@@ -37,8 +36,14 @@ if (isPostgres) {
   }
 } else {
   console.log('📁 [DB] Conectando a SQLite local (diagnostico.db)...');
-  const dbPath = path.join(process.cwd(), 'diagnostico.db');
-  sqliteDb = new sqlite3.Database(dbPath);
+  try {
+    // Dynamic require to avoid loading the native binary during production build
+    const sqlite3Module = require('sqlite3').verbose();
+    const dbPath = path.join(process.cwd(), 'diagnostico.db');
+    sqliteDb = new sqlite3Module.Database(dbPath);
+  } catch (sqliteError) {
+    console.warn('⚠️ [DB] sqlite3 no disponible (normal en producción). Se requiere DATABASE_URL.');
+  }
 }
 
 /**
