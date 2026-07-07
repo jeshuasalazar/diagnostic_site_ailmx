@@ -68,12 +68,12 @@ export function query(sql: string, params: any[] = []): Promise<{ rows: any[]; r
                        normalizedSql.includes('RETURNING');
       
       if (isSelect) {
-        sqliteDb!.all(sqliteSql, sqliteParams, (err, rows) => {
+        sqliteDb!.all(sqliteSql, sqliteParams, (err: Error | null, rows: any[]) => {
           if (err) return reject(err);
           resolve({ rows: rows || [], rowCount: rows ? rows.length : 0 });
         });
       } else {
-        sqliteDb!.run(sqliteSql, sqliteParams, function (err) {
+        sqliteDb!.run(sqliteSql, sqliteParams, function (err: Error | null) {
           if (err) return reject(err);
           resolve({ rows: [], rowCount: this.changes });
         });
@@ -104,7 +104,7 @@ export async function initDb() {
         
       for (const statement of statements) {
         await new Promise<void>((resolve, reject) => {
-          sqliteDb!.run(statement, (err) => {
+          sqliteDb!.run(statement, (err: Error | null) => {
             if (err) {
               console.error(`❌ Error ejecutando: ${statement.substring(0, 50)}...`);
               return reject(err);
